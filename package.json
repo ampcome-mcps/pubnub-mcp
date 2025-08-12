@@ -7,7 +7,9 @@
   "bin": "index.js",
   "scripts": {
     "test": "node test.js",
-    "test-all": "node test_all.js"
+    "test-all": "node test_all.js",
+    "prepare": "npm run build",
+    "build": "echo 'Building...'"
   },
   "files": [
     "index.js",
